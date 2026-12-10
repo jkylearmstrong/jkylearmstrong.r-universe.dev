@@ -1,0 +1,14 @@
+[
+  {
+    "package": "TempleCBE",
+    "url": "https://github.com/jkylearmstrong/TempleCBE"
+  },
+  {
+    "package": "omopduckdb",
+    "url": "https://github.com/jkylearmstrong/omop-duck-db"
+  },
+  {
+    "package": "pslongSim",
+    "url": "https://github.com/jkylearmstrong/pslongSim"
+  }
+]
