@@ -14,5 +14,9 @@
   {
     "package": "tidyRANN",
     "url": "https://github.com/jkylearmstrong/tidyRANN"
+  },
+  {
+    "package": "MLPScore",
+    "url": "https://github.com/jkylearmstrong/ML-PScore"
   }
 ]
