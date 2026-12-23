@@ -10,5 +10,9 @@
   {
     "package": "pslongSim",
     "url": "https://github.com/jkylearmstrong/pslongSim"
+  },
+  {
+    "package": "tidyRANN",
+    "url": "https://github.com/jkylearmstrong/tidyRANN"
   }
 ]
